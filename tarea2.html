@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styleTarea2.css">
+    <title>Registro de Empleados </title>
+</head>
+<body>
+<header>
+    <h1>Registro de empledos  JC</h1>
+        <img src="./WhatsApp Image 2026-07-25 at 7.35.10 PM.jpeg" alt="logo JC" class="logo">
+</header>
+<main class="main">
+    <section class="card">
+        <from>
+            <h2 display>Formulario</h2>
+            <h2>Ingrese los datos del empleado</h2>
+            <nav class="formulario">
+             <div class="grid-form, contenedor, campo">
+                  <div class="izquierda">
+                    <label for="nombre"><strong>Nombre completo</strong></label>
+                    <input type="text" id="nombre" placeholder="Ingrese el nombre">
+             </div>
+             <div class="grid-form, contenedor, campo">
+                    <label for="correo"><strong>Correo electrónico</strong></label>
+                    <input type="email" id="correo" placeholder="email">
+             </div>
+             <div class="grid-form, contenedor, campo">
+                    <label for="telefono"><strong>Telefono</strong></label>
+                    <input type="tel" id="telefono" placeholder="tel">
+             </div>
+             <div class="grid-form, contenedor, campo">
+                    <label for="departamento"><strong>Departameto</strong></label>
+                    <select id="departamento" name="Departamento" required>
+                        <option>Seleccione...</option>
+                        <option>Recursos humanos</option>
+                        <option>Finanzas y contabilidad</option>
+                        <option>Ventas</option>
+                        <option>Marketing</option>
+                        <option>Produccion u operacion</option>
+                        <option>Logistica</option>
+                        <option>Tecnologia</option>
+                        <option>Atencion al cliente</option>
+                        <option>Departamento legal</option>
+                    </select>
+             </div>
+                  </div> 
+             <a><div class="grid-form, contenedor, campo">
+                    <label for="cargo"><strong>cargo</strong></label>
+                    <input type="cargo" id="cargo" placeholder="cargo">
+             </div>
+
+             <div class="campo">
+                    <label for="salario"><strong>Salario mensual</strong></label>
+                    <input type="number" id="number" placeholder="salario"> 
+             </div>
+
+             <div class="campo">
+                    <label><strong>Tipo de jornada</strong></label>
+
+                    <label><input type="radio" name="jornada"> Presencial</label>
+                    <label><input type="radio" name="jornada"> Remoto</label>
+                    <label><input type="radio" name="jornada"> Híbrido</label>
+             </div>
+
+             <div class="campo">
+                    
+                    <label><strong>Modos de notificación</strong></label>
+
+                    <label><input type="checkbox"> Email</label>
+                    <label><input type="checkbox"> SMS</label>
+             </div>
+            </a>
+             <div class="botones" >
+                <a><button class="btn-primary" type="submit">
+                    Guardar Registro
+                </button></a>
+                <a><button class="btn-secondary" type="reset">
+                    Limpiar
+                </button></a>
+             </div>
+            </nav>
+        </from>
+    </section>
+<hr>     
+    
+    <header class="header">
+    <h2>Empleados Registrados</h2>
+        <div class="tabla-responsive">
+             <table class="contenedor">  
+                <thead>
+                    <tr>
+                        <th>foto</th>
+                        <th>id</th>
+                        <th>Nombre</th>
+                        <th>cargo</th>
+                        <th>correo</th>
+                        <th>Departamento</th>
+                        <th>salario</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th><img src="https://img.magnific.com/foto-gratis/joven-hombre-barbudo-camisa-rayas_273609-5677.jpg?semt=ais_hybrid&w=740&q=80"></th>
+                        <td>987</td>
+                        <td>Juan Lopez</td>
+                        <td>supervisor</td>
+                        <td>jlc@gmail.com</td>
+                        <td>Recursos humanos</td>
+                        <td class="numero">$2.500.000</td>
+                    </tr>
+
+                    <tr>
+                        <th> <img src="https://pymstatic.com/5844/conversions/personas-emocionales-wide_webp.webp"> </th>
+                        <td>432</td>
+                        <td>mihaly sanchez</td>
+                        <td>abogada</td>
+                        <td>mihsa@gmail.com</td>
+                        <td>abogada</td>
+                        <td class="numero">$2.900.000</td>
+                    </tr>
+
+                    <tr>
+                        <th> <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8cGVyc29uYXN8ZW58MHx8MHx8fDA%3D"> </th>
+                        <td>432</td>
+                        <td>daniel morales</td>
+                        <td>coodinador logistico</td>
+                        <td>juyg@gmail.com</td>
+                        <td>logistica</td>
+                        <td class="numero">$3.500.000</td>
+                    </tr>
+                    <tr>
+                        <th> <img src="https://plus.unsplash.com/premium_photo-1690407617542-2f210cf20d7e?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cGVyc29uYXN8ZW58MHx8MHx8fDA%3D"></th>
+                        <td>654</td>
+                        <td>Diana Marieta</td>
+                        <td>servicio al cliente</td>
+                        <td>dfgh@gmail.com</td>
+                        <td>atencion al cliente</td>
+                        <td class="numero">$2.000.000</td>
+                    </tr>
+                    <tr>
+                        <th> <img src="https://img.magnific.com/foto-gratis/estilo-vida-emociones-gente-concepto-casual-confiado-agradable-sonriente-mujer-asiatica-brazos-cruzados-pecho-seguro-listo-ayudar-escuchando-companeros-trabajo-participando-conversacion_1258-59335.jpg?semt=ais_hybrid&w=740&q=80"></th>
+                        <td>234</td>
+                        <td>monica salazar</td>
+                        <td>auxiliar</td>
+                        <td>oikj@gmail.com</td>
+                        <td>tecnologia</td>
+                        <td class="numero">$2.500.000</td>
+                    </tr>
+                </tbody>
+            
+            </table>
+
+        </div>
+
+    </header>
+
+</main>
+<hr>
+<hr>
+<footer class="footer,">
+    <p>tel: 3004325667</p>
+    <p>JCS.A.S@outlook.com</p>
+    <p>Bogota.Colombia</p>
+    <p>JC S.A.S © 2026  derechos reservados</p>
+</footer>
+</body>
+</html>
